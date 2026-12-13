@@ -1,0 +1,182 @@
+{
+  "subject": "sub-006",
+  "line_noise": {
+    "Raw (unfiltered)": {
+      "peak_60Hz_dB": 2.2,
+      "peak_above_neighbours_dB": 11.2,
+      "at_60Hz_vs_raw_dB": 0.0
+    },
+    "Ours: 0.1\u201340 Hz (continuous)": {
+      "peak_60Hz_dB": -48.0,
+      "peak_above_neighbours_dB": 0.4,
+      "at_60Hz_vs_raw_dB": -50.2
+    },
+    "Authors: 0.1\u201320 Hz": {
+      "peak_60Hz_dB": -49.4,
+      "peak_above_neighbours_dB": -0.0,
+      "at_60Hz_vs_raw_dB": -51.6
+    }
+  },
+  "exemplar_erps": {
+    "Oddball P3 (Pz)": {
+      "Authors": {
+        "n": [
+          41,
+          156
+        ],
+        "mean_diff_uV": 6.98,
+        "winsorized_diff_uV": 6.81,
+        "fdr_segments_ms": [
+          [
+            346,
+            562
+          ]
+        ],
+        "cluster_sig": [
+          {
+            "start_ms": 334,
+            "end_ms": 568,
+            "p": 0.0002
+          }
+        ]
+      },
+      "Ours": {
+        "n": [
+          41,
+          156
+        ],
+        "mean_diff_uV": 6.01,
+        "winsorized_diff_uV": 5.98,
+        "fdr_segments_ms": [
+          [
+            66,
+            70
+          ],
+          [
+            264,
+            310
+          ],
+          [
+            338,
+            566
+          ],
+          [
+            626,
+            640
+          ]
+        ],
+        "cluster_sig": [
+          {
+            "start_ms": 250,
+            "end_ms": 318,
+            "p": 0.0222
+          },
+          {
+            "start_ms": 332,
+            "end_ms": 570,
+            "p": 0.0002
+          }
+        ]
+      }
+    },
+    "Gambling RewP (FCz)": {
+      "Authors": {
+        "n": [
+          120,
+          120
+        ],
+        "mean_diff_uV": 2.02,
+        "winsorized_diff_uV": 1.93,
+        "fdr_segments_ms": [],
+        "cluster_sig": [
+          {
+            "start_ms": 164,
+            "end_ms": 310,
+            "p": 0.0246
+          }
+        ]
+      },
+      "Ours": {
+        "n": [
+          120,
+          120
+        ],
+        "mean_diff_uV": 2.05,
+        "winsorized_diff_uV": 1.99,
+        "fdr_segments_ms": [],
+        "cluster_sig": [
+          {
+            "start_ms": 156,
+            "end_ms": 342,
+            "p": 0.0086
+          }
+        ]
+      }
+    }
+  },
+  "autoreject_check": {
+    "P3_rare_Pz_300_500_before_AR_uV": 8.85,
+    "P3_rare_Pz_300_500_after_AR_uV": 8.77,
+    "RewP_diff_FCz_200_320_before_AR_uV": 2.19,
+    "RewP_diff_FCz_200_320_after_AR_uV": 2.05
+  },
+  "game_overlap": {
+    "n_main_events": 2440,
+    "events_per_min": 77.9,
+    "median_gap_ms": 244.0,
+    "median_shoot_to_hit_ms": 88.0,
+    "pct_hits_with_event_in_baseline": 83.0
+  },
+  "game_erps_Cz_150_350ms": {
+    "hit": {
+      "Null": 0.46,
+      "Authors avg": 4.69,
+      "Ours avg": 4.21,
+      "Ours deconvolved": 3.52
+    },
+    "enemy": {
+      "Null": 0.46,
+      "Authors avg": 7.04,
+      "Ours avg": 6.68,
+      "Ours deconvolved": 6.15
+    },
+    "wall": {
+      "Null": 0.46,
+      "Authors avg": 3.68,
+      "Ours avg": 2.87,
+      "Ours deconvolved": 0.82
+    },
+    "shoot": {
+      "Null": 0.46,
+      "Authors avg": 2.61,
+      "Ours avg": 2.84,
+      "Ours deconvolved": 2.33
+    }
+  },
+  "game_erps_Pz_300_550ms": {
+    "hit": {
+      "Null": 0.08,
+      "Authors avg": 0.63,
+      "Ours avg": -0.04,
+      "Ours deconvolved": -0.45
+    },
+    "enemy": {
+      "Null": 0.08,
+      "Authors avg": 3.41,
+      "Ours avg": 2.69,
+      "Ours deconvolved": 2.39
+    },
+    "wall": {
+      "Null": 0.08,
+      "Authors avg": 3.54,
+      "Ours avg": 2.99,
+      "Ours deconvolved": 0.63
+    },
+    "shoot": {
+      "Null": 0.08,
+      "Authors avg": 0.52,
+      "Ours avg": 0.43,
+      "Ours deconvolved": 0.17
+    }
+  }
+}

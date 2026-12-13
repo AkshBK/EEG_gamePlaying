@@ -1,0 +1,323 @@
+{
+  "subject": "sub-006",
+  "shift_ms": 40.0,
+  "exemplar": {
+    "events": {
+      "standard": 159,
+      "rare": 41,
+      "loss": 120,
+      "win": 120
+    },
+    "authors": {
+      "bad_channels": [
+        "T8",
+        "F8"
+      ],
+      "epochs_dropped_pct": 0.68,
+      "n_ics": 39,
+      "ics_blink_VEOG": [],
+      "ics_move_HEOG": [
+        1
+      ],
+      "kept": {
+        "standard": 156,
+        "rare": 41,
+        "loss": 120,
+        "win": 120
+      }
+    },
+    "ours": {
+      "epochs_dropped_pct": 0.68,
+      "mean_channels_repaired_per_epoch": 6.0,
+      "kept": {
+        "standard": 156,
+        "rare": 41,
+        "loss": 120,
+        "win": 120
+      }
+    }
+  },
+  "game": {
+    "events": {
+      "shoot": 589,
+      "wall": 384,
+      "enemy": 136,
+      "star": 1062,
+      "ammo": 57,
+      "hit": 212
+    },
+    "authors": {
+      "events_removed_by_500ms_rule": 819,
+      "bad_channels": [
+        "F8"
+      ],
+      "epochs_dropped_pct": 0.8,
+      "n_ics": 40,
+      "ics_blink_VEOG": [],
+      "ics_move_HEOG": [
+        0
+      ],
+      "kept": {
+        "shoot": 581,
+        "wall": 147,
+        "enemy": 135,
+        "star": 478,
+        "ammo": 57,
+        "hit": 204
+      }
+    },
+    "ours": {
+      "epochs_dropped_pct": 0.0,
+      "mean_channels_repaired_per_epoch": 5.9,
+      "kept": {
+        "shoot": 588,
+        "wall": 384,
+        "enemy": 136,
+        "star": 1062,
+        "ammo": 57,
+        "hit": 211
+      }
+    }
+  },
+  "ours_cleaning": {
+    "bad_channels_ransac_exemplar": [
+      "C6",
+      "T8",
+      "TP7"
+    ],
+    "bad_channels_neighbour_exemplar": [
+      "T8",
+      "TP7"
+    ],
+    "bad_channels_confirmed_exemplar": [
+      "T8",
+      "TP7"
+    ],
+    "typical_neighbour_r_exemplar": 0.786,
+    "bad_channels_ransac_game": [
+      "T8",
+      "TP7"
+    ],
+    "bad_channels_neighbour_game": [
+      "T8"
+    ],
+    "bad_channels_confirmed_game": [
+      "T8"
+    ],
+    "typical_neighbour_r_game": 0.765,
+    "bad_channels_interpolated": [
+      "T8",
+      "TP7"
+    ],
+    "ica_fit_seconds_kept_exemplar": "1149/1154",
+    "ica_fit_seconds_kept_game": "2036/2049",
+    "n_ics": 31,
+    "iclabel_all": [
+      {
+        "ic": 0,
+        "label": "eye blink",
+        "prob": 0.989,
+        "excluded": true
+      },
+      {
+        "ic": 1,
+        "label": "eye blink",
+        "prob": 0.999,
+        "excluded": true
+      },
+      {
+        "ic": 2,
+        "label": "brain",
+        "prob": 0.997,
+        "excluded": false
+      },
+      {
+        "ic": 3,
+        "label": "muscle artifact",
+        "prob": 0.835,
+        "excluded": false
+      },
+      {
+        "ic": 4,
+        "label": "muscle artifact",
+        "prob": 0.981,
+        "excluded": true
+      },
+      {
+        "ic": 5,
+        "label": "brain",
+        "prob": 0.311,
+        "excluded": false
+      },
+      {
+        "ic": 6,
+        "label": "brain",
+        "prob": 0.988,
+        "excluded": false
+      },
+      {
+        "ic": 7,
+        "label": "other",
+        "prob": 0.548,
+        "excluded": false
+      },
+      {
+        "ic": 8,
+        "label": "muscle artifact",
+        "prob": 0.787,
+        "excluded": false
+      },
+      {
+        "ic": 9,
+        "label": "muscle artifact",
+        "prob": 0.967,
+        "excluded": true
+      },
+      {
+        "ic": 10,
+        "label": "brain",
+        "prob": 0.963,
+        "excluded": false
+      },
+      {
+        "ic": 11,
+        "label": "muscle artifact",
+        "prob": 0.967,
+        "excluded": true
+      },
+      {
+        "ic": 12,
+        "label": "muscle artifact",
+        "prob": 0.92,
+        "excluded": false
+      },
+      {
+        "ic": 13,
+        "label": "muscle artifact",
+        "prob": 0.972,
+        "excluded": true
+      },
+      {
+        "ic": 14,
+        "label": "muscle artifact",
+        "prob": 0.996,
+        "excluded": true
+      },
+      {
+        "ic": 15,
+        "label": "muscle artifact",
+        "prob": 0.952,
+        "excluded": true
+      },
+      {
+        "ic": 16,
+        "label": "muscle artifact",
+        "prob": 0.627,
+        "excluded": false
+      },
+      {
+        "ic": 17,
+        "label": "brain",
+        "prob": 0.745,
+        "excluded": false
+      },
+      {
+        "ic": 18,
+        "label": "muscle artifact",
+        "prob": 0.887,
+        "excluded": false
+      },
+      {
+        "ic": 19,
+        "label": "muscle artifact",
+        "prob": 0.733,
+        "excluded": false
+      },
+      {
+        "ic": 20,
+        "label": "brain",
+        "prob": 0.888,
+        "excluded": false
+      },
+      {
+        "ic": 21,
+        "label": "brain",
+        "prob": 0.634,
+        "excluded": false
+      },
+      {
+        "ic": 22,
+        "label": "muscle artifact",
+        "prob": 0.977,
+        "excluded": true
+      },
+      {
+        "ic": 23,
+        "label": "muscle artifact",
+        "prob": 0.996,
+        "excluded": true
+      },
+      {
+        "ic": 24,
+        "label": "muscle artifact",
+        "prob": 0.962,
+        "excluded": true
+      },
+      {
+        "ic": 25,
+        "label": "brain",
+        "prob": 0.963,
+        "excluded": false
+      },
+      {
+        "ic": 26,
+        "label": "eye blink",
+        "prob": 0.699,
+        "excluded": false
+      },
+      {
+        "ic": 27,
+        "label": "brain",
+        "prob": 0.749,
+        "excluded": false
+      },
+      {
+        "ic": 28,
+        "label": "muscle artifact",
+        "prob": 0.967,
+        "excluded": true
+      },
+      {
+        "ic": 29,
+        "label": "muscle artifact",
+        "prob": 0.722,
+        "excluded": false
+      },
+      {
+        "ic": 30,
+        "label": "muscle artifact",
+        "prob": 0.983,
+        "excluded": true
+      }
+    ],
+    "ics_removed": {
+      "0": "eye blink (0.99)",
+      "1": "eye blink (1.00)",
+      "4": "muscle artifact (0.98)",
+      "9": "muscle artifact (0.97)",
+      "11": "muscle artifact (0.97)",
+      "13": "muscle artifact (0.97)",
+      "14": "muscle artifact (1.00)",
+      "15": "muscle artifact (0.95)",
+      "22": "muscle artifact (0.98)",
+      "23": "muscle artifact (1.00)",
+      "24": "muscle artifact (0.96)",
+      "28": "muscle artifact (0.97)",
+      "30": "muscle artifact (0.98)"
+    },
+    "eog_corr_would_pick": [
+      1,
+      5
+    ]
+  }
+}
